@@ -28,7 +28,7 @@ from openpyxl.utils import get_column_letter
 
 # Streamlit listens on the whole network by default. The books should stay on this PC,
 # so browsers on other machines are refused unless this is changed to True.
-ALLOW_OTHER_COMPUTERS = False
+ALLOW_OTHER_COMPUTERS = True
 
 DEFAULT_DSN = "TallyODBC64_9000"
 DEFAULT_PORT = 9000
